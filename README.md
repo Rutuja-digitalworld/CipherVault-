@@ -1,4 +1,4 @@
-# CipherVault!
+# CipherVault
 
 > **Local browser-based file encryption, decryption, and integrity verification tool built with AES-256-GCM and PBKDF2-SHA256.**
 
