@@ -1,0 +1,762 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 7539 >>
+stream
+0.60 w
+0.060 0.090 0.160 rg
+0.00 655.89 595.28 186.00 re f
+0.60 w
+0.110 0.310 0.850 rg
+0.00 655.89 595.28 4.00 re f
+0.580 0.720 1.000 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 787.89 Tm (DATA PROTECTION  -  PROJECT DOCUMENTATION) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 30.00 Tf 1 0 0 1 48.00 749.89 Tm (CipherVault) Tj ET
+0.820 0.860 0.920 rg
+BT /F1 11.00 Tf 1 0 0 1 48.00 727.89 Tm (Local browser-based file encryption, decryption, and SHA-256 integrity verification) Tj ET
+0.820 0.860 0.920 rg
+BT /F1 11.00 Tf 1 0 0 1 48.00 711.89 Tm (tool powered by AES-256-GCM and PBKDF2-SHA256.) Tj ET
+0.200 0.260 0.360 RG
+0.70 w
+48.00 693.89 m 547.28 693.89 l S
+1.000 1.000 1.000 rg
+BT /F2 9.20 Tf 1 0 0 1 48.00 675.89 Tm (Author: Rutuja Umesh Kadam) Tj ET
+0.760 0.820 0.900 rg
+BT /F1 8.80 Tf 1 0 0 1 263.00 675.89 Tm (Architecture: Zero-Upload / Web Crypto API) Tj ET
+0.760 0.820 0.900 rg
+BT /F3 8.80 Tf 1 0 0 1 475.28 675.89 Tm (Format: .cvlt v1) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 625.89 Tm (01) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 14.50 Tf 1 0 0 1 48.00 608.89 Tm (Overview & Problem Statement) Tj ET
+0.860 0.890 0.920 RG
+0.90 w
+48.00 600.89 m 547.28 600.89 l S
+0.75 w
+0.960 0.970 0.980 rg
+0.860 0.890 0.920 RG
+48.00 483.89 499.28 102.00 re B
+0.060 0.090 0.160 rg
+BT /F2 9.00 Tf 1 0 0 1 62.00 567.89 Tm (Domain) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 9.00 Tf 1 0 0 1 132.00 567.89 Tm (Data Protection & Client-Side Cryptography) Tj ET
+0.860 0.890 0.920 RG
+0.50 w
+62.00 553.89 m 533.28 553.89 l S
+0.060 0.090 0.160 rg
+BT /F2 9.00 Tf 1 0 0 1 62.00 539.89 Tm (Problem) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 9.00 Tf 1 0 0 1 132.00 539.89 Tm (Sensitive files are often stored without protection on local drives, USB media, or shared) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 9.00 Tf 1 0 0 1 132.00 526.89 Tm (cloud folders, increasing the risk of unauthorized access.) Tj ET
+0.860 0.890 0.920 RG
+0.50 w
+62.00 512.89 m 533.28 512.89 l S
+0.060 0.090 0.160 rg
+BT /F2 9.00 Tf 1 0 0 1 62.00 500.89 Tm (Solution) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 9.00 Tf 1 0 0 1 132.00 500.89 Tm (CipherVault seals files and notes inside authenticated AES-256-GCM containers directly in) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 9.00 Tf 1 0 0 1 132.00 487.89 Tm (the browser with zero server uploads and built-in tamper detection.) Tj ET
+0.70 w
+0.940 0.960 1.000 rg
+0.750 0.840 0.980 RG
+48.00 425.89 499.28 44.00 re B
+0.100 0.230 0.650 rg
+BT /F2 9.00 Tf 1 0 0 1 62.00 452.89 Tm (What does Zero-Upload mean?) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.60 Tf 1 0 0 1 62.00 438.89 Tm (Your files, passphrases, and keyfiles never leave your device. Every cryptographic operation executes locally) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.60 Tf 1 0 0 1 62.00 426.89 Tm (inside your web browser memory and continues to work offline.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 401.89 Tm (02) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 14.50 Tf 1 0 0 1 48.00 384.89 Tm (Key Features) Tj ET
+0.860 0.890 0.920 RG
+0.90 w
+48.00 376.89 m 547.28 376.89 l S
+0.70 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 277.89 242.64 84.00 re B
+0.060 0.090 0.160 rg
+BT /F2 9.60 Tf 1 0 0 1 60.00 341.89 Tm (File Vault \(Encrypt & Decrypt\)) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 326.89 Tm (Encrypts any file type \(PDF, image, archive,) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 315.09 Tm (spreadsheet, code\) into an authenticated .cvlt) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 303.29 Tm (container using AES-256-GCM. Seals original) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 291.49 Tm (filename, MIME type, size, timestamp, and optional) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 279.69 Tm (memo inside the ciphertext.) Tj ET
+0.70 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+304.64 277.89 242.64 84.00 re B
+0.060 0.090 0.160 rg
+BT /F2 9.60 Tf 1 0 0 1 316.64 341.89 Tm (Live Header Inspector & Format Guard) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 326.89 Tm (Reads the first 37 header bytes before decryption to) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 315.09 Tm (display format version, cipher, PBKDF2 rounds, salt,) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 303.29 Tm (and IV. Automatically detects unencrypted files) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 291.49 Tm (\(PDF, PNG, JPEG, ZIP, GIF\) and offers a one-click) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 279.69 Tm (switch to Encrypt mode.) Tj ET
+0.70 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 181.89 242.64 84.00 re B
+0.060 0.090 0.160 rg
+BT /F2 9.60 Tf 1 0 0 1 60.00 245.89 Tm (Passphrase Strength & Keyfile 2FA) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 230.89 Tm (Includes a real-time entropy estimator, CSPRNG) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 219.09 Tm (generator \(4-word or 20-char random\), selectable) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 207.29 Tm (PBKDF2-SHA256 work factors \(100k / 310k / 600k\), and) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 195.49 Tm (optional secondary keyfile SHA-256 mixing.) Tj ET
+0.70 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+304.64 181.89 242.64 84.00 re B
+0.060 0.090 0.160 rg
+BT /F2 9.60 Tf 1 0 0 1 316.64 245.89 Tm (Text Cipher \(CVLT1: Armored Format\)) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 230.89 Tm (Protects short sensitive notes, passwords, or) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 219.09 Tm (recovery codes as portable Base64 strings prefixed) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 207.29 Tm (with CVLT1:. Includes clipboard copy, .txt download,) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 195.49 Tm (and instant decrypt verification.) Tj ET
+0.70 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 85.89 242.64 84.00 re B
+0.060 0.090 0.160 rg
+BT /F2 9.60 Tf 1 0 0 1 60.00 149.89 Tm (SHA-256 Integrity Checker) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 134.89 Tm (Computes cryptographic SHA-256 digests locally.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 123.09 Tm (Compare a file against an expected 64-character hex) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 111.29 Tm (checksum or drop two files side by side to confirm) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 60.00 99.49 Tm (byte-for-byte identity.) Tj ET
+0.70 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+304.64 85.89 242.64 84.00 re B
+0.060 0.090 0.160 rg
+BT /F2 9.60 Tf 1 0 0 1 316.64 149.89 Tm (Local Metadata-Only Activity Log) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 134.89 Tm (Stores operation history in localStorage \(timestamp,) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 123.09 Tm (action, filename, size, hash, duration\) with live) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 111.29 Tm (search and filtering. Never stores passphrases,) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 316.64 99.49 Tm (keyfiles, or file contents.) Tj ET
+0.400 0.450 0.550 rg
+BT /F1 8.30 Tf 1 0 0 1 48.00 65.89 Tm (Additional usability features: built-in sample sensitive file generator, one-click round-trip Test Decrypt button, and interactive architecture guide.) Tj ET
+0.860 0.890 0.920 RG
+0.60 w
+48.00 42.00 m 547.28 42.00 l S
+0.450 0.500 0.580 rg
+BT /F1 7.80 Tf 1 0 0 1 48.00 28.00 Tm (CipherVault  |  Made by Rutuja Umesh Kadam  |  Data Protection Documentation) Tj ET
+0.450 0.500 0.580 rg
+BT /F1 7.80 Tf 1 0 0 1 504.38 28.00 Tm (Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 12716 >>
+stream
+0.400 0.450 0.550 rg
+BT /F2 8.00 Tf 1 0 0 1 48.00 803.89 Tm (CipherVault  -  Workflow Architecture & Container Specification) Tj ET
+0.860 0.890 0.920 RG
+0.60 w
+48.00 795.89 m 547.28 795.89 l S
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 773.89 Tm (03) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 14.50 Tf 1 0 0 1 48.00 756.89 Tm (Workflow Architecture) Tj ET
+0.860 0.890 0.920 RG
+0.90 w
+48.00 748.89 m 547.28 748.89 l S
+0.75 w
+0.960 0.970 0.980 rg
+0.860 0.890 0.920 RG
+48.00 581.89 499.28 152.00 re B
+0.400 0.450 0.550 rg
+BT /F2 7.60 Tf 1 0 0 1 62.00 715.89 Tm (CLIENT-SIDE PROCESSING PIPELINE  \(100% INSIDE BROWSER MEMORY\)) Tj ET
+0.80 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+62.00 613.89 132.00 86.00 re B
+0.110 0.310 0.850 rg
+BT /F2 7.50 Tf 1 0 0 1 72.00 681.89 Tm (1. USER INPUTS) Tj ET
+0.060 0.090 0.160 rg
+BT /F1 8.10 Tf 1 0 0 1 72.00 664.89 Tm (- File or text snippet) Tj ET
+0.060 0.090 0.160 rg
+BT /F1 8.10 Tf 1 0 0 1 72.00 650.89 Tm (- Passphrase) Tj ET
+0.060 0.090 0.160 rg
+BT /F1 8.10 Tf 1 0 0 1 72.00 636.89 Tm (- Optional keyfile) Tj ET
+0.060 0.090 0.160 rg
+BT /F1 8.10 Tf 1 0 0 1 72.00 622.89 Tm (- Optional sealed note) Tj ET
+0.110 0.310 0.850 RG
+1.40 w
+196.00 656.89 m 218.00 656.89 l S
+0.110 0.310 0.850 rg
+BT /F2 10.00 Tf 1 0 0 1 211.00 653.69 Tm (>) Tj ET
+0.80 w
+0.060 0.090 0.160 rg
+0.060 0.090 0.160 RG
+220.00 613.89 174.00 86.00 re B
+0.580 0.720 1.000 rg
+BT /F2 7.50 Tf 1 0 0 1 230.00 681.89 Tm (2. WEB CRYPTO ENGINE) Tj ET
+1.000 1.000 1.000 rg
+BT /F1 8.10 Tf 1 0 0 1 230.00 664.89 Tm (- SHA-256 input digest) Tj ET
+1.000 1.000 1.000 rg
+BT /F1 8.10 Tf 1 0 0 1 230.00 650.89 Tm (- Random 16B salt + 12B IV) Tj ET
+1.000 1.000 1.000 rg
+BT /F1 8.10 Tf 1 0 0 1 230.00 636.89 Tm (- PBKDF2-SHA256 key stretch) Tj ET
+1.000 1.000 1.000 rg
+BT /F1 8.10 Tf 1 0 0 1 230.00 622.89 Tm (- AES-256-GCM seal / verify) Tj ET
+0.110 0.310 0.850 RG
+1.40 w
+396.00 656.89 m 418.00 656.89 l S
+0.110 0.310 0.850 rg
+BT /F2 10.00 Tf 1 0 0 1 411.00 653.69 Tm (>) Tj ET
+0.80 w
+0.940 0.990 0.950 rg
+0.640 0.860 0.700 RG
+420.00 613.89 121.00 86.00 re B
+0.080 0.500 0.240 rg
+BT /F2 7.50 Tf 1 0 0 1 430.00 681.89 Tm (3. LOCAL OUTPUT) Tj ET
+0.060 0.090 0.160 rg
+BT /F1 8.10 Tf 1 0 0 1 430.00 663.89 Tm (- .cvlt file export) Tj ET
+0.060 0.090 0.160 rg
+BT /F1 8.10 Tf 1 0 0 1 430.00 648.89 Tm (- CVLT1: text string) Tj ET
+0.060 0.090 0.160 rg
+BT /F1 8.10 Tf 1 0 0 1 430.00 633.89 Tm (- Metadata-only log) Tj ET
+0.400 0.450 0.550 rg
+BT /F1 7.70 Tf 1 0 0 1 62.00 595.89 Tm (Note: Raw password material buffer is zeroed out in memory immediately after key derivation. Zero network requests carry user data.) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 11.00 Tf 1 0 0 1 48.00 559.89 Tm (Encryption Workflow) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 541.89 Tm (1.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 541.89 Tm (Read file into ArrayBuffer and compute SHA-256) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 529.89 Tm (digest.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 513.89 Tm (2.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 513.89 Tm (Generate unique 16-byte random salt and 12-byte GCM) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 501.89 Tm (IV.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 485.89 Tm (3.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 485.89 Tm (Combine passphrase with optional keyfile SHA-256) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 473.89 Tm (digest.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 457.89 Tm (4.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 457.89 Tm (Derive 256-bit key via PBKDF2-SHA256 \(100k / 310k /) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 445.89 Tm (600k\).) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 429.89 Tm (5.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 429.89 Tm (Pack [4B metaLen][JSON metadata][raw file bytes].) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 413.89 Tm (6.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 413.89 Tm (Encrypt with AES-256-GCM \(128-bit auth tag\) and) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 63.00 401.89 Tm (prepend header.) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 11.00 Tf 1 0 0 1 306.64 559.89 Tm (Decryption Workflow) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 306.64 541.89 Tm (1.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 541.89 Tm (Inspect first 37 bytes for CVLT magic, version,) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 529.89 Tm (rounds, salt, IV.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 306.64 513.89 Tm (2.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 513.89 Tm (If non-.cvlt file \(e.g. PDF\), warn user and offer) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 501.89 Tm (Encrypt mode.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 306.64 485.89 Tm (3.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 485.89 Tm (Re-derive 256-bit AES key using passphrase, keyfile,) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 473.89 Tm (and salt.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 306.64 457.89 Tm (4.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 457.89 Tm (Verify 128-bit GCM auth tag before releasing any) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 445.89 Tm (plaintext.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 306.64 429.89 Tm (5.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 429.89 Tm (Reject wrong passphrase, missing keyfile, or) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 417.89 Tm (tampered bytes.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 306.64 401.89 Tm (6.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 401.89 Tm (Restore original filename, MIME type, memo, and file) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 321.64 389.89 Tm (payload.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 351.89 Tm (04) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 14.50 Tf 1 0 0 1 48.00 334.89 Tm (Binary Container Format \(.cvlt v1\)) Tj ET
+0.860 0.890 0.920 RG
+0.90 w
+48.00 326.89 m 547.28 326.89 l S
+0.50 w
+0.930 0.950 0.970 rg
+1.000 1.000 1.000 RG
+48.00 275.89 43.44 36.00 re B
+0.060 0.090 0.160 rg
+BT /F2 7.20 Tf 1 0 0 1 53.00 296.89 Tm (Magic) Tj ET
+0.400 0.450 0.550 rg
+BT /F3 6.80 Tf 1 0 0 1 53.00 284.89 Tm (4 B) Tj ET
+0.50 w
+0.930 0.950 0.970 rg
+1.000 1.000 1.000 RG
+92.94 275.89 28.46 36.00 re B
+0.060 0.090 0.160 rg
+BT /F2 7.20 Tf 1 0 0 1 97.94 296.89 Tm (Ver) Tj ET
+0.400 0.450 0.550 rg
+BT /F3 6.80 Tf 1 0 0 1 97.94 284.89 Tm (1 B) Tj ET
+0.50 w
+0.930 0.950 0.970 rg
+1.000 1.000 1.000 RG
+122.89 275.89 43.44 36.00 re B
+0.060 0.090 0.160 rg
+BT /F2 7.20 Tf 1 0 0 1 127.89 296.89 Tm (Iter) Tj ET
+0.400 0.450 0.550 rg
+BT /F3 6.80 Tf 1 0 0 1 127.89 284.89 Tm (4 B) Tj ET
+0.50 w
+0.930 0.950 0.970 rg
+1.000 1.000 1.000 RG
+167.83 275.89 68.40 36.00 re B
+0.060 0.090 0.160 rg
+BT /F2 7.20 Tf 1 0 0 1 172.83 296.89 Tm (Salt) Tj ET
+0.400 0.450 0.550 rg
+BT /F3 6.80 Tf 1 0 0 1 172.83 284.89 Tm (16 B) Tj ET
+0.50 w
+0.930 0.950 0.970 rg
+1.000 1.000 1.000 RG
+237.73 275.89 53.42 36.00 re B
+0.060 0.090 0.160 rg
+BT /F2 7.20 Tf 1 0 0 1 242.73 296.89 Tm (IV) Tj ET
+0.400 0.450 0.550 rg
+BT /F3 6.80 Tf 1 0 0 1 242.73 284.89 Tm (12 B) Tj ET
+0.50 w
+0.110 0.310 0.850 rg
+1.000 1.000 1.000 RG
+292.65 275.89 183.23 36.00 re B
+1.000 1.000 1.000 rg
+BT /F2 7.20 Tf 1 0 0 1 297.65 296.89 Tm (Encrypted Metadata + Payload) Tj ET
+0.820 0.890 1.000 rg
+BT /F3 6.80 Tf 1 0 0 1 297.65 284.89 Tm (Variable) Tj ET
+0.50 w
+0.110 0.310 0.850 rg
+1.000 1.000 1.000 RG
+477.38 275.89 68.40 36.00 re B
+1.000 1.000 1.000 rg
+BT /F2 7.20 Tf 1 0 0 1 482.38 296.89 Tm (Tag) Tj ET
+0.820 0.890 1.000 rg
+BT /F3 6.80 Tf 1 0 0 1 482.38 284.89 Tm (16 B) Tj ET
+0.50 w
+0.930 0.950 0.970 rg
+0.860 0.890 0.920 RG
+48.00 260.89 8.00 8.00 re B
+0.400 0.450 0.550 rg
+BT /F1 7.50 Tf 1 0 0 1 60.00 261.89 Tm (Unencrypted header \(37 bytes total\)) Tj ET
+0.60 w
+0.110 0.310 0.850 rg
+218.00 260.89 8.00 8.00 re f
+0.400 0.450 0.550 rg
+BT /F1 7.50 Tf 1 0 0 1 230.00 261.89 Tm (Encrypted & authenticated \(AES-256-GCM\)) Tj ET
+0.60 w
+0.930 0.950 0.970 rg
+0.860 0.890 0.920 RG
+48.00 227.89 499.28 22.00 re B
+0.060 0.090 0.160 rg
+BT /F2 7.80 Tf 1 0 0 1 54.00 235.89 Tm (Byte Offset) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.80 Tf 1 0 0 1 128.00 235.89 Tm (Size) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.80 Tf 1 0 0 1 180.00 235.89 Tm (Field) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.80 Tf 1 0 0 1 258.00 235.89 Tm (Status) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.80 Tf 1 0 0 1 330.00 235.89 Tm (Purpose) Tj ET
+0.40 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 203.89 499.28 24.00 re B
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 54.00 212.89 Tm (0 - 3) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 128.00 212.89 Tm (4 B) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.60 Tf 1 0 0 1 180.00 212.89 Tm (Magic) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 258.00 212.89 Tm (Plaintext) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 330.00 212.89 Tm (ASCII signature "CVLT" identifying valid containers.) Tj ET
+0.40 w
+0.960 0.970 0.980 rg
+0.860 0.890 0.920 RG
+48.00 179.89 499.28 24.00 re B
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 54.00 188.89 Tm (4) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 128.00 188.89 Tm (1 B) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.60 Tf 1 0 0 1 180.00 188.89 Tm (Version) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 258.00 188.89 Tm (Plaintext) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 330.00 188.89 Tm (Format version byte \(0x01\) for forward compatibility.) Tj ET
+0.40 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 155.89 499.28 24.00 re B
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 54.00 164.89 Tm (5 - 8) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 128.00 164.89 Tm (4 B) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.60 Tf 1 0 0 1 180.00 164.89 Tm (Iterations) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 258.00 164.89 Tm (Plaintext) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 330.00 164.89 Tm (Uint32 big-endian PBKDF2-SHA256 work factor.) Tj ET
+0.40 w
+0.960 0.970 0.980 rg
+0.860 0.890 0.920 RG
+48.00 131.89 499.28 24.00 re B
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 54.00 140.89 Tm (9 - 24) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 128.00 140.89 Tm (16 B) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.60 Tf 1 0 0 1 180.00 140.89 Tm (Salt) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 258.00 140.89 Tm (Plaintext) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 330.00 140.89 Tm (Random per-file salt ensuring unique derived keys.) Tj ET
+0.40 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 107.89 499.28 24.00 re B
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 54.00 116.89 Tm (25 - 36) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 128.00 116.89 Tm (12 B) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.60 Tf 1 0 0 1 180.00 116.89 Tm (IV) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 258.00 116.89 Tm (Plaintext) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 330.00 116.89 Tm (Random 96-bit initialization vector for AES-GCM.) Tj ET
+0.40 w
+0.960 0.970 0.980 rg
+0.860 0.890 0.920 RG
+48.00 83.89 499.28 24.00 re B
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 54.00 92.89 Tm (37..N-17) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 128.00 92.89 Tm (Var.) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.60 Tf 1 0 0 1 180.00 92.89 Tm (Payload) Tj ET
+0.100 0.230 0.650 rg
+BT /F1 7.60 Tf 1 0 0 1 258.00 92.89 Tm (Encrypted) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 330.00 92.89 Tm ([4B metaLen][UTF-8 JSON metadata][raw file bytes].) Tj ET
+0.40 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 59.89 499.28 24.00 re B
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 54.00 68.89 Tm (Last 16 B) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 128.00 68.89 Tm (16 B) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 7.60 Tf 1 0 0 1 180.00 68.89 Tm (Auth Tag) Tj ET
+0.100 0.230 0.650 rg
+BT /F1 7.60 Tf 1 0 0 1 258.00 68.89 Tm (Encrypted) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 7.60 Tf 1 0 0 1 330.00 68.89 Tm (128-bit GCM authentication tag for tamper detection.) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 9.50 Tf 1 0 0 1 48.00 43.89 Tm (Armored Text Format \(CVLT1:\)) Tj ET
+0.60 w
+0.930 0.950 0.970 rg
+0.860 0.890 0.920 RG
+48.00 7.89 499.28 28.00 re B
+0.060 0.090 0.160 rg
+BT /F3 8.30 Tf 1 0 0 1 58.00 18.89 Tm (CVLT1:<base64\( [4B iterations][16B salt][12B IV][ciphertext + 16B GCM tag] \)>) Tj ET
+0.860 0.890 0.920 RG
+0.60 w
+48.00 42.00 m 547.28 42.00 l S
+0.450 0.500 0.580 rg
+BT /F1 7.80 Tf 1 0 0 1 48.00 28.00 Tm (CipherVault  |  Made by Rutuja Umesh Kadam  |  Data Protection Documentation) Tj ET
+0.450 0.500 0.580 rg
+BT /F1 7.80 Tf 1 0 0 1 504.38 28.00 Tm (Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 8396 >>
+stream
+0.400 0.450 0.550 rg
+BT /F2 8.00 Tf 1 0 0 1 48.00 803.89 Tm (CipherVault  -  Security Model, Tech Stack & Setup Guide) Tj ET
+0.860 0.890 0.920 RG
+0.60 w
+48.00 795.89 m 547.28 795.89 l S
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 773.89 Tm (05) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 14.50 Tf 1 0 0 1 48.00 756.89 Tm (Security Model & Honest Limitations) Tj ET
+0.860 0.890 0.920 RG
+0.90 w
+48.00 748.89 m 547.28 748.89 l S
+0.060 0.090 0.160 rg
+BT /F2 10.50 Tf 1 0 0 1 48.00 733.89 Tm (Best Practices) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 48.00 716.89 Tm (- Use a unique passphrase of at least 4 random words or) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 48.00 704.29 Tm (16+ mixed characters.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 48.00 687.69 Tm (- Store your passphrase separately from encrypted .cvlt) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 48.00 675.09 Tm (files \(e.g., password manager\).) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 48.00 658.49 Tm (- Keep a secure backup of any attached keyfile;) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 48.00 645.89 Tm (altering 1 byte prevents decryption.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 48.00 629.29 Tm (- Use the Test Decrypt button to confirm recovery) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 48.00 616.69 Tm (before deleting originals.) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 10.50 Tf 1 0 0 1 306.64 733.89 Tm (Known Limitations) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 306.64 716.89 Tm (- No password reset or backdoor exists. Lost) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 306.64 704.29 Tm (passphrases cannot be recovered.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 306.64 687.69 Tm (- Decrypts only CipherVault .cvlt files and CVLT1:) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 306.64 675.09 Tm (strings, not Adobe/ZIP locks.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 306.64 658.49 Tm (- Does not securely shred or delete unencrypted) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 306.64 645.89 Tm (originals already on disk.) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 306.64 629.29 Tm (- In-memory Web Crypto processing works best for files) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.70 Tf 1 0 0 1 306.64 616.69 Tm (under ~250 MB.) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 578.09 Tm (06) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 14.50 Tf 1 0 0 1 48.00 561.09 Tm (Technology Stack) Tj ET
+0.860 0.890 0.920 RG
+0.90 w
+48.00 553.09 m 547.28 553.09 l S
+0.50 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 514.09 499.28 24.00 re B
+0.060 0.090 0.160 rg
+BT /F2 8.50 Tf 1 0 0 1 58.00 523.09 Tm (Frontend Framework) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 213.00 523.09 Tm (React 19 + TypeScript) Tj ET
+0.50 w
+0.960 0.970 0.980 rg
+0.860 0.890 0.920 RG
+48.00 490.09 499.28 24.00 re B
+0.060 0.090 0.160 rg
+BT /F2 8.50 Tf 1 0 0 1 58.00 499.09 Tm (Build Tool) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 213.00 499.09 Tm (Vite 8) Tj ET
+0.50 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 466.09 499.28 24.00 re B
+0.060 0.090 0.160 rg
+BT /F2 8.50 Tf 1 0 0 1 58.00 475.09 Tm (Styling & Typography) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 213.00 475.09 Tm (Tailwind CSS v4 \(Plus Jakarta Sans, DM Sans, JetBrains Mono\)) Tj ET
+0.50 w
+0.960 0.970 0.980 rg
+0.860 0.890 0.920 RG
+48.00 442.09 499.28 24.00 re B
+0.060 0.090 0.160 rg
+BT /F2 8.50 Tf 1 0 0 1 58.00 451.09 Tm (Icons) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 213.00 451.09 Tm (Lucide React) Tj ET
+0.50 w
+1.000 1.000 1.000 rg
+0.860 0.890 0.920 RG
+48.00 418.09 499.28 24.00 re B
+0.060 0.090 0.160 rg
+BT /F2 8.50 Tf 1 0 0 1 58.00 427.09 Tm (Cryptography Engine) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 213.00 427.09 Tm (Native Browser Web Crypto API \(PBKDF2, SHA-256, AES-GCM\)) Tj ET
+0.50 w
+0.960 0.970 0.980 rg
+0.860 0.890 0.920 RG
+48.00 394.09 499.28 24.00 re B
+0.060 0.090 0.160 rg
+BT /F2 8.50 Tf 1 0 0 1 58.00 403.09 Tm (Local Persistence) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.50 Tf 1 0 0 1 213.00 403.09 Tm (Browser localStorage \(non-sensitive activity metadata only\)) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 368.09 Tm (07) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 14.50 Tf 1 0 0 1 48.00 351.09 Tm (Project Structure) Tj ET
+0.860 0.890 0.920 RG
+0.90 w
+48.00 343.09 m 547.28 343.09 l S
+0.60 w
+0.960 0.970 0.980 rg
+0.860 0.890 0.920 RG
+48.00 78.29 499.28 249.80 re B
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 312.09 Tm (CipherVault/) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 299.89 Tm (  index.html                         App metadata, title, and font imports) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 287.69 Tm (  metadata.json                      App name and description) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 275.49 Tm (  package.json                       Dependencies and npm scripts) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 263.29 Tm (  README.md                          GitHub documentation & workflow overview) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 251.09 Tm (  public/CipherVault-Project-Documentation.pdf) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 238.89 Tm (  src/) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 226.69 Tm (    main.tsx                         React entry point) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 214.49 Tm (    index.css                        Tailwind v4 theme tokens & base styles) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 202.29 Tm (    types.ts                         Shared TypeScript interfaces & enums) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 190.09 Tm (    App.tsx                          Main shell and tab navigation) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 177.89 Tm (    lib/crypto.ts                    Web Crypto engine, .cvlt format, SHA-256) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 165.69 Tm (    lib/history.ts                   localStorage metadata-only activity log) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 153.49 Tm (    components/Header.tsx            Sticky top navigation bar) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 141.29 Tm (    components/FileVault.tsx         File encrypt/decrypt workbench & inspector) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 129.09 Tm (    components/TextCipher.tsx        CVLT1: armored text encryption/decryption) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 116.89 Tm (    components/IntegrityChecker.tsx  SHA-256 verifier & two-file comparator) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 104.69 Tm (    components/ActivityLog.tsx       Searchable & filterable history table) Tj ET
+0.280 0.330 0.410 rg
+BT /F3 7.60 Tf 1 0 0 1 60.00 92.49 Tm (    components/ArchitectureSection.tsx  Interactive .cvlt diagram & PDF link) Tj ET
+0.110 0.310 0.850 rg
+BT /F2 8.50 Tf 1 0 0 1 48.00 54.29 Tm (08) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 14.50 Tf 1 0 0 1 48.00 37.29 Tm (Getting Started & Author) Tj ET
+0.860 0.890 0.920 RG
+0.90 w
+48.00 29.29 m 547.28 29.29 l S
+0.60 w
+0.060 0.090 0.160 rg
+48.00 -59.71 499.28 74.00 re f
+0.580 0.720 1.000 rg
+BT /F3 8.20 Tf 1 0 0 1 62.00 -2.71 Tm (# Install dependencies & start development server \(port 3000\)) Tj ET
+0.940 0.960 0.990 rg
+BT /F3 8.20 Tf 1 0 0 1 62.00 -14.21 Tm (npm install && npm run dev) Tj ET
+0.940 0.960 0.990 rg
+BT /F3 8.20 Tf 1 0 0 1 62.00 -25.71 Tm () Tj ET
+0.580 0.720 1.000 rg
+BT /F3 8.20 Tf 1 0 0 1 62.00 -37.21 Tm (# Type-check and build for production) Tj ET
+0.940 0.960 0.990 rg
+BT /F3 8.20 Tf 1 0 0 1 62.00 -48.71 Tm (npm run lint && npm run build) Tj ET
+0.70 w
+0.940 0.960 1.000 rg
+0.750 0.840 0.980 RG
+48.00 -125.71 499.28 48.00 re B
+0.060 0.090 0.160 rg
+BT /F2 11.00 Tf 1 0 0 1 62.00 -97.71 Tm (Made by Rutuja Umesh Kadam) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.30 Tf 1 0 0 1 62.00 -112.71 Tm (CipherVault  -  Data Protection File Encryption & Decryption Tool  \(Open for educational & personal use\)) Tj ET
+0.860 0.890 0.920 RG
+0.60 w
+48.00 42.00 m 547.28 42.00 l S
+0.450 0.500 0.580 rg
+BT /F1 7.80 Tf 1 0 0 1 48.00 28.00 Tm (CipherVault  |  Made by Rutuja Umesh Kadam  |  Data Protection Documentation) Tj ET
+0.450 0.500 0.580 rg
+BT /F1 7.80 Tf 1 0 0 1 504.38 28.00 Tm (Page 3 of 3) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000000428 00000 n 
+0000008019 00000 n 
+0000008171 00000 n 
+0000020940 00000 n 
+0000021092 00000 n 
+0000029541 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+29695
+%%EOF

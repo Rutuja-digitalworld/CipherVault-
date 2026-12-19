@@ -118,6 +118,13 @@ export default function App() {
             >
               How It Works
             </button>
+            <a
+              href="/CS_CipherVault_Rutuja_Umesh_Kadam.pdf"
+              download="CS_CipherVault_Rutuja_Umesh_Kadam.pdf"
+              className="font-medium text-accent hover:underline"
+            >
+              Capstone PDF
+            </a>
           </div>
         </div>
       </footer>
