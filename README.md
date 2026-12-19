@@ -10,7 +10,7 @@
 
 - **Domain:** Data Protection
 - **Problem:** Sensitive files are often stored without protection on personal devices, removable drives, or shared cloud folders, increasing the risk of unauthorized access.
-- **Solution:** CipherVault is a client-side file encryption and decryption web application that seals sensitive files and text snippets inside authenticated containers directly in your browser—with zero uploads, zero server storage, and built-in tamper detection.
+- **Solution:** CipherVault is a client-side file encryption and decryption web application that seals sensitive files and text snippets inside authenticated containers directly in your browser—with zero uploads (means your files and passphrases are never sent over the internet to any server or cloud storage. All encryption, decryption, and checksum verification happen completely inside your web browser on your own device—so nobody else can ever see, store, or intercept your files (it even works offline).), zero server storage, and built-in tamper detection.
 
 ---
 
