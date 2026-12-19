@@ -216,4 +216,4 @@ npm run preview
 
 ## License
 
-This project is open for educational and personal data protection use.
+DO NOT USE WITHOUT RIGHTS!
